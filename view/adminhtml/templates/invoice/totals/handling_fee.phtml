@@ -1,0 +1,19 @@
+<?php
+/** @var \Cidroy\HandlingFee\Block\Adminhtml\Invoice\Totals $block */
+?>
+<?php $fee = $block->getInvoice()->getHandlingFee(); ?>
+
+<?php if ($fee && $fee > 0): ?>
+<tr>
+    <td class="mark" colspan="1">
+        <strong><?= $escaper->escapeHtml(__('Handling Fee')) ?></strong>
+    </td>
+    <td class="amount">
+        <strong>
+            <?= $escaper->escapeHtml(
+                $block->getInvoice()->getOrder()->formatPrice($fee)
+            ) ?>
+        </strong>
+    </td>
+</tr>
+<?php endif; ?>

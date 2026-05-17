@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <platform_fee>
+            <general>
+                <active>1</active>
+                <platform_fee>10</platform_fee>
+                <platform_fee_label>Platform Fee</platform_fee_label>
+            </general>
+        </platform_fee>
+    </default>
+</config>
